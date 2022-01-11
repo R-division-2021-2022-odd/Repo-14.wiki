@@ -12,5 +12,5 @@ This gaming bot uses the following set of instructions in the game:
 1. The program changes the combination of the enemies and keeps playing until the user is defeated.
 
 References:
-https://www.quora.com/How-do-I-write-a-bot-for-a-videogame
-https://en.wikipedia.org/wiki/Video_game_bot
+* https://www.quora.com/How-do-I-write-a-bot-for-a-videogame
+* https://en.wikipedia.org/wiki/Video_game_bot
