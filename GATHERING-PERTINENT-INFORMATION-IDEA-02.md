@@ -10,3 +10,7 @@ This gaming bot uses the following set of instructions in the game:
 1. If the enemy is withing the range, the character is supposed to attack.
 1. The character is given lives based on the scores obtained.
 1. The program changes the combination of the enemies and keeps playing until the user is defeated.
+
+References:
+https://www.quora.com/How-do-I-write-a-bot-for-a-videogame
+https://en.wikipedia.org/wiki/Video_game_bot
