@@ -3,7 +3,7 @@
 * ![abcd](https://preview.redd.it/7dz9xenpd9i41.jpg?width=800&format=pjpg&auto=webp&s=4bb05cdf0205011acf5f4ecda9f39fd9627945fc)
 * ![abcd](https://i.ytimg.com/vi/unKrYAbQOlE/maxresdefault.jpg)
 
-THINGS REQUIRED FOR THIS PROJECT ARE AS FOLLOWS:
+## THINGS REQUIRED FOR THIS PROJECT ARE AS FOLLOWS:
 
 |SI NO|COMPONENTS|QUANTITY REQUIRED|
 |-----|----------|-----------------|
@@ -18,7 +18,7 @@ THINGS REQUIRED FOR THIS PROJECT ARE AS FOLLOWS:
 |09|digital clock|01|
 
 
-STEPS:
+## STEPS:
 
 |SI NO|STEPS|BUILDING GUIDE|
 |-----|-----|--------------|
@@ -36,5 +36,5 @@ STEPS:
 |12|STEP 12|Conclusion|
 
 
-REFERENCE:
+### REFERENCE:
 https://www.youtube.com/watch?v=YK9_i47t6_8 
