@@ -1,7 +1,8 @@
 Welcome to the Repo-14 wiki!
 
 
-## TEAM N0: 14 INFORMATION:
+## TEAM N0 14 
+### INFORMATION:
 
 |SI NO|STUDENT NAME|USN NUMBER|ROLL NO|PLACE OF RESIDENCE|EMAIL	CONTACT|PHONE NO.|
 |-----|------------|----------|-------|------------------|-------------|---------|
