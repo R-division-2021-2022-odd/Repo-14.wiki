@@ -2,7 +2,7 @@ Welcome to the Repo-14 wiki!
 
 
 ## TEAM N0 14 
-### INFORMATION:
+### Team Members:
 
 |SI NO|STUDENT NAME|ROLL NO|PLACE OF RESIDENCE|PHONE NO.|
 |-----|------------|-------|------------------|---------|
