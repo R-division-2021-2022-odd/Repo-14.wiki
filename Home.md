@@ -8,6 +8,6 @@ Welcome to the Repo-14 wiki!
 |-----|------------|-------|------------------|---------|
 |01|NINAAD N Y|1818|DHARWAD|+91 960 666 2525|
 |02|SNEHA S B|1804|GULBARGA|+91 797 512 7913|
-|03|Shradha|1806|GULBARGA|+91 960 627 4444|
+|03|SHRADHA|1806|GULBARGA|+91 960 627 4444|
 |04|SOUMYA H H|1824|DHARWAD|+91 636 459 5408|
 
